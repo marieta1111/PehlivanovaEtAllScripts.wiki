@@ -1,4 +1,4 @@
-The "ITCScripts" folder contains scripts used to calculate k-values for analysis from the raw ITC used in this study.
+The "ITCScripts" folder contains Matlab scripts used to calculate k-values for analysis from the raw ITC data used in this study.
 
 ### fitItcModel_062116.m
 
